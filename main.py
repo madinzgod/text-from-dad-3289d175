@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Text From Dad.
 
-Angle v6 — love you, drive safe, flashlight from 1998:
-- The full dad arc in one text: he says the words, then
-  proves them with gas, tire air, and a trunk flashlight
-  older than the kid. "It works" is pure dad pride.
-- Warmest and most specific version; the cap attempt.
+Angle v7 — call your mother, I don't worry:
+- Dad outsources the worrying to mom while listing every
+  worried thing he already did: oil, tank, jumper cables.
+  The denial is the joke and the love letter at once.
+- Ends with the classic demand: text me when you're home.
 """
 
 import os
@@ -13,8 +13,8 @@ from pathlib import Path
 
 # One line, dad's own voice, unsolicited and unbothered.
 LINE = (
-    "Love you. Drive safe. I put gas in your car, air in your tires, "
-    "and a flashlight in your trunk. The flashlight is from 1998. It works."
+    "Call your mother, she worries. I don't worry. I just checked your "
+    "oil, filled your tank, and put jumper cables in your trunk. Text me home."
 )
 
 
