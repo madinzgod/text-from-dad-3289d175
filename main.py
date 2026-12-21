@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Text From Dad.
 
-Angle v3 — the $9 coffee:
-- Dad economics: a thermos from 2007 still works, so a $9
-  coffee is not a drink, it is a financial decision he gets
-  to audit. The house payment line makes it sting.
-- Specific numbers ($9, 2007) beat generic thrift advice.
+Angle v4 — arrive, leave, thermostat:
+- Two dad obsessions in one text: proof of life on the road
+  and the thermostat nobody is allowed to touch. The sweater
+  order is the punchline and the advice at once.
+- Warmer than v3: the worry underneath is unmistakably dad.
 """
 
 import os
@@ -13,8 +13,8 @@ from pathlib import Path
 
 # One line, dad's own voice, unsolicited and unbothered.
 LINE = (
-    "You paid $9 for coffee? I have a thermos from 2007 that still "
-    "works. That's not a drink, that's a house payment with foam."
+    "Text me when you leave and when you get there. And whoever "
+    "touched my thermostat, put on a sweater. I'm not heating the street."
 )
 
 
