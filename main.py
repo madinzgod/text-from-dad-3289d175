@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Text From Dad.
 
-Angle v5 — fixed it, don't tell your mother:
-- Dad did three jobs unasked (wipers, oil, cash in the
-  glovebox), then swears the kid to secrecy about the amount.
-  The conspiracy with mom thinking $10 is the laugh.
-- Love shown as maintenance plus a small shared lie.
+Angle v6 — love you, drive safe, flashlight from 1998:
+- The full dad arc in one text: he says the words, then
+  proves them with gas, tire air, and a trunk flashlight
+  older than the kid. "It works" is pure dad pride.
+- Warmest and most specific version; the cap attempt.
 """
 
 import os
@@ -13,8 +13,8 @@ from pathlib import Path
 
 # One line, dad's own voice, unsolicited and unbothered.
 LINE = (
-    "Fixed your wipers and changed your oil. There's $20 in the "
-    "glovebox. Don't tell your mother, she thinks I gave you $10."
+    "Love you. Drive safe. I put gas in your car, air in your tires, "
+    "and a flashlight in your trunk. The flashlight is from 1998. It works."
 )
 
 
