@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Text From Dad.
 
-Angle v4 — arrive, leave, thermostat:
-- Two dad obsessions in one text: proof of life on the road
-  and the thermostat nobody is allowed to touch. The sweater
-  order is the punchline and the advice at once.
-- Warmer than v3: the worry underneath is unmistakably dad.
+Angle v5 — fixed it, don't tell your mother:
+- Dad did three jobs unasked (wipers, oil, cash in the
+  glovebox), then swears the kid to secrecy about the amount.
+  The conspiracy with mom thinking $10 is the laugh.
+- Love shown as maintenance plus a small shared lie.
 """
 
 import os
@@ -13,8 +13,8 @@ from pathlib import Path
 
 # One line, dad's own voice, unsolicited and unbothered.
 LINE = (
-    "Text me when you leave and when you get there. And whoever "
-    "touched my thermostat, put on a sweater. I'm not heating the street."
+    "Fixed your wipers and changed your oil. There's $20 in the "
+    "glovebox. Don't tell your mother, she thinks I gave you $10."
 )
 
 
