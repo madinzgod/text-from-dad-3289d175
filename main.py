@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
 """Text From Dad.
 
-Angle v2 — the March photo:
-- Stronger than v1: dad is not just scolding, he has evidence.
-  The kid already tried to fake the tire check once, with a
-  photo where snow gives the date away.
-- Blunt detective work, then a concrete demand: the number
-  on the gauge. Unsolicited advice with a receipt attached.
+Angle v3 — the $9 coffee:
+- Dad economics: a thermos from 2007 still works, so a $9
+  coffee is not a drink, it is a financial decision he gets
+  to audit. The house payment line makes it sting.
+- Specific numbers ($9, 2007) beat generic thrift advice.
 """
 
 import os
@@ -14,8 +13,8 @@ from pathlib import Path
 
 # One line, dad's own voice, unsolicited and unbothered.
 LINE = (
-    "Check your tire pressure. And don't send me that photo from "
-    "March again, I can see the snow. Text me the number on the gauge."
+    "You paid $9 for coffee? I have a thermos from 2007 that still "
+    "works. That's not a drink, that's a house payment with foam."
 )
 
 
