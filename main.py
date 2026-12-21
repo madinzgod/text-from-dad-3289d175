@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Text From Dad.
 
-Angle v1 — the empty bedroom:
-- Classic dad territory: lights left on, the power bill, and a
-  room nobody is in getting the benefit. Blunt, no greeting,
-  no sign-off — typed one-thumb and sent.
-- The joke lands on the bedroom "seeing", which makes the
-  scolding specific instead of a stock dad line.
+Angle v2 — the March photo:
+- Stronger than v1: dad is not just scolding, he has evidence.
+  The kid already tried to fake the tire check once, with a
+  photo where snow gives the date away.
+- Blunt detective work, then a concrete demand: the number
+  on the gauge. Unsolicited advice with a receipt attached.
 """
 
 import os
@@ -14,8 +14,8 @@ from pathlib import Path
 
 # One line, dad's own voice, unsolicited and unbothered.
 LINE = (
-    "Turn the lights off when you leave a room. "
-    "I'm not paying the power company so your empty bedroom can see."
+    "Check your tire pressure. And don't send me that photo from "
+    "March again, I can see the snow. Text me the number on the gauge."
 )
 
 
