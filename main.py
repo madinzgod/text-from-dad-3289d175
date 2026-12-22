@@ -1,11 +1,9 @@
 #!/usr/bin/env python3
 """Text From Dad.
 
-Angle v7 — call your mother, I don't worry:
-- Dad outsources the worrying to mom while listing every
-  worried thing he already did: oil, tank, jumper cables.
-  The denial is the joke and the love letter at once.
-- Ends with the classic demand: text me when you're home.
+Angle v8 — check engine light:
+- Blunt dad advice, Saturday repair, beer payment,
+  text-me-home closer. Love shown as labor.
 """
 
 import os
@@ -13,8 +11,7 @@ from pathlib import Path
 
 # One line, dad's own voice, unsolicited and unbothered.
 LINE = (
-    "Call your mother, she worries. I don't worry. I just checked your "
-    "oil, filled your tank, and put jumper cables in your trunk. Text me home."
+    "Your check engine light is not a suggestion. I raised you better than that. Bring it Saturday, I'll look. Bring beer. Text me when you're home."
 )
 
 
